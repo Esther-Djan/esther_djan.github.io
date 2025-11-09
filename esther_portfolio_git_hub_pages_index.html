@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Esther Djan · Cybersecurity Portfolio</title>
+  <meta name="description" content="Cybersecurity graduate student focused on cloud security, IAM, and privacy. Projects, experience, and contact details." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #11182a;
+      --ink: #e9eefc;
+      --muted: #9fb0d9;
+      --accent: #6aa9ff;
+      --accent-2: #85f3ff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, rgba(133,243,255,0.15), transparent 60%),
+                  radial-gradient(900px 600px at -10% 20%, rgba(106,169,255,0.2), transparent 60%),
+                  var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 80px; }
+    header {
+      display: grid; grid-template-columns: 96px 1fr; gap: 20px; align-items: center;
+      background: rgba(17, 24, 42, 0.6); border: 1px solid rgba(255,255,255,0.06);
+      backdrop-filter: blur(8px); padding: 18px; border-radius: 18px; margin-top: 28px;
+    }
+    .avatar { width: 96px; height: 96px; border-radius: 18px; object-fit: cover; border: 1px solid rgba(255,255,255,0.12); }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0; }
+    .tag { color: var(--muted); font-weight: 500; }
+    .chipbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chip { font-size: 12px; padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); color: var(--muted); }
+    .actions { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px; font-weight: 600; border: 1px solid rgba(255,255,255,0.12); }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #08111f; border-color: transparent; }
+
+    section { margin-top: 36px; }
+    h2 { font-size: 22px; margin: 0 0 14px; letter-spacing: 0.2px; }
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .card { grid-column: span 12; background: var(--panel); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 16px; }
+    @media (min-width: 700px) {
+      .card.half { grid-column: span 6; }
+      .card.third { grid-column: span 4; }
+    }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .muted { color: var(--muted); }
+    ul.clean { list-style: none; padding: 0; margin: 0; }
+    ul.clean li { margin: 8px 0; }
+    .pill { display: inline-block; font-size: 12px; padding: 4px 8px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); color: var(--muted); margin-right: 6px; }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; text-align: center; }
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 900px){ .two-col { grid-template-columns: 1.2fr 1fr; } }
+    .kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12px; background: #0e1627; border:1px solid rgba(255,255,255,0.06); padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Header / Hero -->
+    <header>
+      <img class="avatar" src="images/profile.jpg" alt="Portrait of Esther Djan" />
+      <div>
+        <h1>Esther Djan</h1>
+        <div class="tag">Cybersecurity Graduate Assistant · M.S. Cybersecurity (GVSU)</div>
+        <div class="chipbar">
+          <span class="chip">Cloud Security (AWS)</span>
+          <span class="chip">IAM & Zero Trust</span>
+          <span class="chip">Cryptography</span>
+          <span class="chip">Linux & Networking</span>
+          <span class="chip">Privacy & Compliance</span>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="Esther_Djan_Resume.pdf" target="_blank" rel="noopener">⬇ Download Résumé</a>
+          <a class="btn" href="mailto:your.email@example.com">✉ Email</a>
+          <a class="btn" href="https://www.linkedin.com/in/estherdjan" target="_blank" rel="noopener">in LinkedIn</a>
+          <a class="btn" href="https://github.com/estherdjan" target="_blank" rel="noopener"> GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About & Skills -->
+    <section class="two-col">
+      <div class="card">
+        <h2>About</h2>
+        <p>
+          I’m a cybersecurity graduate student at Grand Valley State University focused on protecting data and infrastructure across cloud environments. I enjoy building practical security projects—like an AES‑encrypted file transfer system with ephemeral Diffie‑Hellman—and translating complex risks into clear actions for teams.
+        </p>
+        <p>
+          Previously, I spent 7+ years in telecom (MTN Ghana) supporting customers and preventing fraud. I’m currently deepening my expertise in IAM, network security, and privacy, and I love teaching peers and creating accessible training content.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Core Skills</h2>
+        <div>
+          <span class="pill">AWS (IAM, EC2, S3)</span>
+          <span class="pill">Linux CLI</span>
+          <span class="pill">Network Security</span>
+          <span class="pill">Python</span>
+          <span class="pill">Cryptography</span>
+          <span class="pill">SIEM fundamentals</span>
+          <span class="pill">Risk & Compliance</span>
+          <span class="pill">Git/GitLab</span>
+          <span class="pill">Accessibility & Alt‑text</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="grid">
+      <div class="card half">
+        <h2>Education</h2>
+        <ul class="clean">
+          <li><strong>M.S., Cybersecurity</strong> — Grand Valley State University (GVSU)</li>
+          <li><strong>Midwifery (In‑progress modules)</strong> — London South Bank University (LSBU)</li>
+          <li><strong>AWS Certified Cloud Practitioner</strong> — in progress (WMCAT pathway)</li>
+        </ul>
+      </div>
+      <div class="card half">
+        <h2>Experience</h2>
+        <ul class="clean">
+          <li><strong>Graduate Assistant, College of Computing (GVSU)</strong> — Event planning, CMS content, accessibility, student engagement.</li>
+          <li><strong>Customer Experience Expert, MTN Ghana</strong> — Data protection, fraud prevention, high‑volume customer support.</li>
+          <li><strong>Cybersecurity Fellow, WMCAT</strong> — Privacy training content, AWS foundations, SOC basics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <div class="card third">
+          <h3>Encrypted File Transfer System</h3>
+          <p class="muted">Python · AES‑GCM · Ephemeral Diffie‑Hellman · RSA‑signed DH · HKDF</p>
+          <p>Built a secure file transfer prototype using authenticated encryption and ephemeral key exchange; includes integrity checks and key‑derivation hardening.</p>
+        </div>
+        <div class="card third">
+          <h3>Data Privacy Quiz</h3>
+          <p class="muted">HTML/CSS/JS · GDPR basics · Training UX</p>
+          <p>Interactive quiz to teach password hygiene, phishing awareness, and privacy principles; used for peer workshops and onboarding.</p>
+        </div>
+        <div class="card third">
+          <h3>Hash‑Based Signatures (Research)</h3>
+          <p class="muted">Post‑quantum primitives · SPHINCS+ overview</p>
+          <p>Survey and explainer on hash‑based signature schemes for quantum‑resistant authentication, with simple code walk‑throughs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="grid">
+      <div class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a> · Location: Grand Rapids, MI · Open to internships & co‑ops</p>
+        <p>Download a printable résumé above or connect via LinkedIn. For collaboration requests, include context, timeline, and tools in your message.</p>
+        <p class="muted">Site built with vanilla HTML/CSS and hosted on GitHub Pages. To edit this page, open <span class="kbd">index.html</span> and update the sections.</p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Esther Djan. All rights reserved.
+    </footer>
+  </div>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
